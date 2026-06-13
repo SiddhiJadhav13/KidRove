@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+@theme {
+  --font-display: 'Fredoka', sans-serif;
+  --font-sans: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  --color-kidrove-orange: #FF6B35;
+  --color-kidrove-blue: #3A86AF;
+  --color-kidrove-purple: #7209B7;
+  --color-kidrove-yellow: #FFD166;
+  --color-kidrove-green: #06D6A0;
+  --color-kidrove-pink: #F72585;
+  --color-kidrove-bg: #FFFDF9;
+  --color-kidrove-card-bg: #FFFFFF;
+
+  --animate-float: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-kidrove-bg);
+  color: #2D3748;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #FF6B35;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E05625;
+}
